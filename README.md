@@ -29,7 +29,7 @@ Download or clone the repo and open `index.html` in any browser.
 
 ## Contact
 
-- Email: goodluckjohn260@gmail.com
+- Email: golden.techcd@gmail.com
 - GitHub: [golden-tcd](https://github.com/golden-tcd)
 
 © Golden_TCD — Beyond imagination.
